@@ -18,6 +18,20 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html lang="en" className={`${archivo.variable} h-full antialiased`}>
       <body className="min-h-full flex flex-col">
+        <div
+          style={{
+            background: "var(--color-accent)",
+            color: "#fff",
+            fontSize: "11.5px",
+            fontWeight: 600,
+            letterSpacing: "0.06em",
+            textTransform: "uppercase",
+            textAlign: "center",
+            padding: "7px 16px",
+          }}
+        >
+          Demo preview — sample listings, no real payments or shipping
+        </div>
         <AuthSessionProvider>{children}</AuthSessionProvider>
       </body>
     </html>

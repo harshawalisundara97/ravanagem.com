@@ -51,7 +51,7 @@ export function LoginForm() {
         </Link>
       </div>
       <div className="note text-[11.5px]">
-        Demo accounts (password: password123): buyer@ravanagems.test · s1@ravanagems.test (seller) · admin@ravanagems.test
+        Demo accounts (password: password123): buyer@ravanagems.test · s1@ravanagems.test (seller)
       </div>
     </form>
   );

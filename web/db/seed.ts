@@ -56,16 +56,6 @@ async function main() {
     kycStatus: "cleared",
   });
 
-  // An admin account.
-  const adminPasswordHash = await bcrypt.hash("password123", 10);
-  await db.insert(users).values({
-    email: "admin@ravanagems.test",
-    passwordHash: adminPasswordHash,
-    name: "S. Perera",
-    role: "admin",
-    kycStatus: "cleared",
-  });
-
   for (const g of mockGems) {
     const sellerId = sellerIdMap.get(g.sellerId);
     if (!sellerId) continue;
@@ -107,7 +97,7 @@ async function main() {
     }
   }
 
-  console.log(`Seeded ${mockSellers.length} sellers, ${mockGems.length} gems, 2 extra accounts (buyer@ravanagems.test, admin@ravanagems.test — password: password123).`);
+  console.log(`Seeded ${mockSellers.length} sellers, ${mockGems.length} gems, 1 extra account (buyer@ravanagems.test — password: password123).`);
   process.exit(0);
 }
 
